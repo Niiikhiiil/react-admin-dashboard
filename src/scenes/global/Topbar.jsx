@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { Box, Icon, IconButton, useTheme } from "@mui/material"
+import { Box, IconButton, useTheme } from "@mui/material"
 import { ColorModeContext, tokens } from "../../theme";
 import InputBase from "@mui/material/InputBase";
 import SearchIcon from "@mui/icons-material/Search";
